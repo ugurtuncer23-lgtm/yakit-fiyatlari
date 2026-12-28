@@ -1,0 +1,39 @@
+name: Fiyatlari guncelle
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Sadece su plaka kodlari (ornek 6,341). Bos = tum iller"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fiyat-guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fiyatlari cek
+        env:
+          EPDK_ONLY: ${{ github.event.inputs.only }}
+        run: python scripts/fetch_prices.py
+      - name: Degisiklik varsa kaydet
+        run: |
+          git config user.name "fiyat-botu"
+          git config user.email "fiyat-botu@users.noreply.github.com"
+          git add data/fiyatlar.json
+          git diff --cached --quiet || git commit -m "Fiyatlar guncellendi"
+          git push
