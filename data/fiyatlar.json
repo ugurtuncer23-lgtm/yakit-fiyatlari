@@ -1,0 +1,24 @@
+{
+ "alinamayan": [],
+ "guncelleme": "2026-12-28T08:05:38Z",
+ "iller": {
+  "341": {
+   "benzin": 76.19,
+   "benzin_tarih": "2026-12-25",
+   "motorin": 89.38,
+   "motorin_tarih": "2026-12-25"
+  },
+  "6": {
+   "benzin": 77.56,
+   "benzin_tarih": "2026-12-25",
+   "motorin": 89.27,
+   "motorin_tarih": "2026-12-25"
+  }
+ },
+ "kaynak": "EPDK - Illere Gore Akaryakit Bayi Fiyatlari (marka ortalamasi)",
+ "not": "Il ortalamasidir; istasyon fiyati farkli olabilir. 341=Istanbul Anadolu, 342=Istanbul Avrupa.",
+ "ulusal": {
+  "benzin": 76.88,
+  "motorin": 89.32
+ }
+}
