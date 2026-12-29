@@ -1,24 +1,504 @@
 {
  "alinamayan": [],
- "guncelleme": "2026-12-28T08:05:38Z",
+ "guncelleme": "2026-12-29T06:40:36Z",
  "iller": {
+  "1": {
+   "benzin": 78.97,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.01,
+   "motorin_tarih": "2026-12-28"
+  },
+  "10": {
+   "benzin": 79.03,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.02,
+   "motorin_tarih": "2026-12-28"
+  },
+  "11": {
+   "benzin": 78.13,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.96,
+   "motorin_tarih": "2026-12-28"
+  },
+  "12": {
+   "benzin": 79.81,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.94,
+   "motorin_tarih": "2026-12-28"
+  },
+  "13": {
+   "benzin": 79.98,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.97,
+   "motorin_tarih": "2026-12-28"
+  },
+  "14": {
+   "benzin": 78.39,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.12,
+   "motorin_tarih": "2026-12-28"
+  },
+  "15": {
+   "benzin": 79.27,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.36,
+   "motorin_tarih": "2026-12-28"
+  },
+  "16": {
+   "benzin": 78.28,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.05,
+   "motorin_tarih": "2026-12-28"
+  },
+  "17": {
+   "benzin": 79.34,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.3,
+   "motorin_tarih": "2026-12-28"
+  },
+  "18": {
+   "benzin": 78.7,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.69,
+   "motorin_tarih": "2026-12-28"
+  },
+  "19": {
+   "benzin": 78.15,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.79,
+   "motorin_tarih": "2026-12-28"
+  },
+  "2": {
+   "benzin": 78.79,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.5,
+   "motorin_tarih": "2026-12-28"
+  },
+  "20": {
+   "benzin": 78.34,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.94,
+   "motorin_tarih": "2026-12-28"
+  },
+  "21": {
+   "benzin": 78.92,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.68,
+   "motorin_tarih": "2026-12-28"
+  },
+  "22": {
+   "benzin": 78.33,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.32,
+   "motorin_tarih": "2026-12-28"
+  },
+  "23": {
+   "benzin": 78.61,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.27,
+   "motorin_tarih": "2026-12-28"
+  },
+  "24": {
+   "benzin": 79.34,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.31,
+   "motorin_tarih": "2026-12-28"
+  },
+  "25": {
+   "benzin": 79.26,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.21,
+   "motorin_tarih": "2026-12-28"
+  },
+  "26": {
+   "benzin": 77.57,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 88.85,
+   "motorin_tarih": "2026-12-28"
+  },
+  "27": {
+   "benzin": 78.53,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.23,
+   "motorin_tarih": "2026-12-28"
+  },
+  "28": {
+   "benzin": 79.19,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.01,
+   "motorin_tarih": "2026-12-28"
+  },
+  "29": {
+   "benzin": 79.09,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.05,
+   "motorin_tarih": "2026-12-28"
+  },
+  "3": {
+   "benzin": 79.18,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.34,
+   "motorin_tarih": "2026-12-28"
+  },
+  "30": {
+   "benzin": 80.05,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 92.04,
+   "motorin_tarih": "2026-12-28"
+  },
+  "31": {
+   "benzin": 78.91,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.93,
+   "motorin_tarih": "2026-12-28"
+  },
+  "32": {
+   "benzin": 78.51,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.23,
+   "motorin_tarih": "2026-12-28"
+  },
+  "33": {
+   "benzin": 78.97,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.02,
+   "motorin_tarih": "2026-12-28"
+  },
   "341": {
-   "benzin": 76.19,
-   "benzin_tarih": "2026-12-25",
-   "motorin": 89.38,
-   "motorin_tarih": "2026-12-25"
+   "benzin": 76.2,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.39,
+   "motorin_tarih": "2026-12-28"
+  },
+  "342": {
+   "benzin": 78.11,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 88.88,
+   "motorin_tarih": "2026-12-28"
+  },
+  "35": {
+   "benzin": 77.83,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.46,
+   "motorin_tarih": "2026-12-28"
+  },
+  "36": {
+   "benzin": 79.41,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.36,
+   "motorin_tarih": "2026-12-28"
+  },
+  "37": {
+   "benzin": 79.04,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.99,
+   "motorin_tarih": "2026-12-28"
+  },
+  "38": {
+   "benzin": 78.54,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.19,
+   "motorin_tarih": "2026-12-28"
+  },
+  "39": {
+   "benzin": 78.38,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.39,
+   "motorin_tarih": "2026-12-28"
+  },
+  "4": {
+   "benzin": 79.78,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.77,
+   "motorin_tarih": "2026-12-28"
+  },
+  "40": {
+   "benzin": 78.58,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.56,
+   "motorin_tarih": "2026-12-28"
+  },
+  "41": {
+   "benzin": 77.0,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 88.46,
+   "motorin_tarih": "2026-12-28"
+  },
+  "42": {
+   "benzin": 79.19,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.27,
+   "motorin_tarih": "2026-12-28"
+  },
+  "43": {
+   "benzin": 79.05,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.9,
+   "motorin_tarih": "2026-12-28"
+  },
+  "44": {
+   "benzin": 79.39,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.37,
+   "motorin_tarih": "2026-12-28"
+  },
+  "45": {
+   "benzin": 78.09,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.64,
+   "motorin_tarih": "2026-12-28"
+  },
+  "46": {
+   "benzin": 79.16,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.2,
+   "motorin_tarih": "2026-12-28"
+  },
+  "47": {
+   "benzin": 79.8,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.85,
+   "motorin_tarih": "2026-12-28"
+  },
+  "48": {
+   "benzin": 78.31,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.91,
+   "motorin_tarih": "2026-12-28"
+  },
+  "49": {
+   "benzin": 79.82,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.86,
+   "motorin_tarih": "2026-12-28"
+  },
+  "5": {
+   "benzin": 78.26,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.83,
+   "motorin_tarih": "2026-12-28"
+  },
+  "50": {
+   "benzin": 79.05,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.08,
+   "motorin_tarih": "2026-12-28"
+  },
+  "51": {
+   "benzin": 78.88,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.95,
+   "motorin_tarih": "2026-12-28"
+  },
+  "52": {
+   "benzin": 78.95,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.88,
+   "motorin_tarih": "2026-12-28"
+  },
+  "53": {
+   "benzin": 79.1,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.02,
+   "motorin_tarih": "2026-12-28"
+  },
+  "54": {
+   "benzin": 77.3,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 88.71,
+   "motorin_tarih": "2026-12-28"
+  },
+  "55": {
+   "benzin": 78.16,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.79,
+   "motorin_tarih": "2026-12-28"
+  },
+  "56": {
+   "benzin": 78.61,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.1,
+   "motorin_tarih": "2026-12-28"
+  },
+  "57": {
+   "benzin": 79.0,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.93,
+   "motorin_tarih": "2026-12-28"
+  },
+  "58": {
+   "benzin": 79.17,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.21,
+   "motorin_tarih": "2026-12-28"
+  },
+  "59": {
+   "benzin": 78.07,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.95,
+   "motorin_tarih": "2026-12-28"
   },
   "6": {
    "benzin": 77.56,
-   "benzin_tarih": "2026-12-25",
+   "benzin_tarih": "2026-12-28",
    "motorin": 89.27,
-   "motorin_tarih": "2026-12-25"
+   "motorin_tarih": "2026-12-28"
+  },
+  "60": {
+   "benzin": 78.32,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.86,
+   "motorin_tarih": "2026-12-28"
+  },
+  "61": {
+   "benzin": 79.05,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.01,
+   "motorin_tarih": "2026-12-28"
+  },
+  "62": {
+   "benzin": 79.94,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.95,
+   "motorin_tarih": "2026-12-28"
+  },
+  "63": {
+   "benzin": 78.72,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.4,
+   "motorin_tarih": "2026-12-28"
+  },
+  "64": {
+   "benzin": 78.3,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.89,
+   "motorin_tarih": "2026-12-28"
+  },
+  "65": {
+   "benzin": 79.69,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.76,
+   "motorin_tarih": "2026-12-28"
+  },
+  "66": {
+   "benzin": 78.16,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.81,
+   "motorin_tarih": "2026-12-28"
+  },
+  "67": {
+   "benzin": 78.62,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.24,
+   "motorin_tarih": "2026-12-28"
+  },
+  "68": {
+   "benzin": 79.18,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.15,
+   "motorin_tarih": "2026-12-28"
+  },
+  "69": {
+   "benzin": 79.22,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.16,
+   "motorin_tarih": "2026-12-28"
+  },
+  "7": {
+   "benzin": 79.3,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.45,
+   "motorin_tarih": "2026-12-28"
+  },
+  "70": {
+   "benzin": 79.09,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.06,
+   "motorin_tarih": "2026-12-28"
+  },
+  "71": {
+   "benzin": 78.59,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.55,
+   "motorin_tarih": "2026-12-28"
+  },
+  "72": {
+   "benzin": 79.79,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.84,
+   "motorin_tarih": "2026-12-28"
+  },
+  "73": {
+   "benzin": 79.81,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.97,
+   "motorin_tarih": "2026-12-28"
+  },
+  "74": {
+   "benzin": 78.73,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.48,
+   "motorin_tarih": "2026-12-28"
+  },
+  "75": {
+   "benzin": 79.47,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.31,
+   "motorin_tarih": "2026-12-28"
+  },
+  "76": {
+   "benzin": 79.91,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.88,
+   "motorin_tarih": "2026-12-28"
+  },
+  "77": {
+   "benzin": 77.86,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.71,
+   "motorin_tarih": "2026-12-28"
+  },
+  "78": {
+   "benzin": 78.7,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.46,
+   "motorin_tarih": "2026-12-28"
+  },
+  "79": {
+   "benzin": 79.06,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.01,
+   "motorin_tarih": "2026-12-28"
+  },
+  "8": {
+   "benzin": 79.26,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 91.21,
+   "motorin_tarih": "2026-12-28"
+  },
+  "80": {
+   "benzin": 78.98,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 90.92,
+   "motorin_tarih": "2026-12-28"
+  },
+  "81": {
+   "benzin": 78.24,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.97,
+   "motorin_tarih": "2026-12-28"
+  },
+  "9": {
+   "benzin": 78.14,
+   "benzin_tarih": "2026-12-28",
+   "motorin": 89.74,
+   "motorin_tarih": "2026-12-28"
   }
  },
  "kaynak": "EPDK - Illere Gore Akaryakit Bayi Fiyatlari (marka ortalamasi)",
  "not": "Il ortalamasidir; istasyon fiyati farkli olabilir. 341=Istanbul Anadolu, 342=Istanbul Avrupa.",
  "ulusal": {
-  "benzin": 76.88,
-  "motorin": 89.32
+  "benzin": 78.8,
+  "motorin": 90.66
  }
 }
